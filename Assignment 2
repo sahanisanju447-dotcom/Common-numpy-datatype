@@ -1,0 +1,124 @@
+print("\n----------------------------------------COMMON NUMPY AND DATA TYPE---------------------------------------- \n")
+
+print("\n<----------------------------------------QUESTION NUMBER 1---------------------------------------->\n")
+# Create a NumPy array using dtype=np.int8 containing five integer values. Display the array and its dtype.
+
+import numpy as np
+arr1 = np.array([10,20,30,40,50],dtype=np.int8)
+print("Array = ",arr1)
+print("Data type = ",arr1.dtype)
+
+print("\n<----------------------------------------QUESTION NUMBER 2---------------------------------------->\n")
+# Create a NumPy array using dtype=np.int32 containing 100, 200, 300, 400. Display the array and dtype
+
+import numpy as np
+arr2 = np.array([100,200,300,400],dtype=np.int32)
+print("Array = ",arr2)
+print("Data type = ",arr2.dtype)
+
+print("\n<----------------------------------------QUESTION NUMBER 3---------------------------------------->\n")
+# Create a NumPy array using dtype=np.int64 containing five integer values. Display the array and dtype.
+
+import numpy as np
+arr3 = np.array([20,40,60,80,100],dtype=np.int64)
+print("Array = ",arr3)
+print("Data type = ",arr3.dtype)
+
+print("\n<----------------------------------------QUESTION NUMBER 4---------------------------------------->\n")
+# Create a NumPy array using dtype=np.uint8 containing values between 0 and 255. Display the array and dtype.
+
+import numpy as np
+arr4 = np.array([0,50,100,150,200],dtype=np.uint8)
+print("Array = ",arr4)
+print("Data type = ",arr4.dtype)
+
+print("\n<----------------------------------------QUESTION NUMBER 5---------------------------------------->\n")
+# Create two arrays containing the same values, one using np.float32 and the other using np.float64. Display both arrays and their dtypes.
+
+import numpy as np
+arr5 = np.array([1.1,2.2,3.3,4.4,5.5,6.6,7.7,8.8,9.9,0.1],dtype=np.float32)
+arr5b = np.array([1.1,2.2,3.3,4.4,5.5,6.6,7.7,8.8,9.9,0.1],dtype=np.float64)
+print("Array = ",arr5)
+print("Data Type = ",arr5.dtype)
+print("\n")
+print("Array = ",arr5b)
+print("Data type = ",arr5b.dtype)
+
+print("\n<----------------------------------------QUESTION NUMBER 6---------------------------------------->\n")
+# Create a NumPy array using dtype=np.bool_ containing [True, False, True, True, False]. Display the array and dtype.
+
+import numpy as np
+arr6 = np.array([True,False,True,True,False],dtype=np.bool_)
+print("Array = ",arr6)
+print("Data type = ",arr6.dtype)
+
+print("\n<----------------------------------------QUESTION NUMBER 7---------------------------------------->\n")
+# Create a NumPy array using dtype=np.complex64 containing three complex values. Display the array and dtype.
+import numpy as np
+arr7 = np.array([2+3j,3-4j,4+5j],dtype=np.complex64)
+print("Array = ",arr7)
+print("Data type = ",arr7.dtype)
+
+print("\n<----------------------------------------QUESTION NUMBER 8---------------------------------------->\n")
+# Create a NumPy array using dtype=np.str_ containing ['Python', 'NumPy', 'Pandas']. Display the array and dtype.
+
+import numpy as np
+arr8 = np.array(['python','numpy','pandas'],dtype=np.str_)
+print("Array = ",arr8)
+print("Data type = ",arr8.dtype)
+
+print("\n<----------------------------------------QUESTION NUMBER 9---------------------------------------->\n")
+# Create a NumPy array using dtype=object containing [10, 'Python', 3.14, True]. Display the array and dtype.
+import numpy as np
+arr9 = np.array(["Python",True,3.14,1000],dtype=object)
+print("Array = ",arr9)
+print("Data type = ",arr9.dtype)
+
+print("\n<----------------------------------------QUESTION NUMBER 10---------------------------------------->\n")
+#Create separate NumPy arrays using the following dtypes: np.int32, np.int64, np.uint8, np.float32, np.float64, np.bool_, np.complex64, np.str_, and object.Display each array and its corresponding dtype.
+#  Also write one short comment beside each array describing the type of data it represents.
+
+import numpy as np
+
+#1. np.int32
+arr_int32 = np.array([10, -20, 30], dtype=np.int32)  # Represents 32-bit signed integers
+print("Array =", arr_int32, "| Data type =", arr_int32.dtype)
+
+# 2. np.int64
+arr_int64 = np.array([100000, -200000, 300000], dtype=np.int64)  # Represents 64-bit signed integers
+print("Array =", arr_int64, "| Data type =", arr_int64.dtype)
+
+# 3. np.uint8
+arr_uint8 = np.array([0, 128, 255], dtype=np.uint8)  # Represents 8-bit unsigned positive integers (0 to 255)
+print("Array =", arr_uint8, "| Data type =", arr_uint8.dtype)
+
+# 4. np.float32
+arr_float32 = np.array([1.5, 2.75, 3.14], dtype=np.float32)  # Represents single-precision floating-point numbers
+print("Array =", arr_float32, "| Data type =", arr_float32.dtype)
+
+# 5. np.float64
+arr_float64 = np.array([3.14159265, 2.71828182], dtype=np.float64)  # Represents double-precision floating-point numbers
+print("Array =", arr_float64, "| Data type =", arr_float64.dtype)
+
+#6. np.bool_
+arr_bool = np.array([True, False, True], dtype=np.bool_)  # Represents boolean values (True or False)
+print("Array =", arr_bool, "| Data type =", arr_bool.dtype)
+
+# # 7. np.complex64
+arr_complex = np.array([1 + 2j, 3 + 4j], dtype=np.complex64)  # Represents complex numbers with real and imaginary parts
+print("Array =", arr_complex, "| Data type =", arr_complex.dtype)
+
+#8. np.str_
+arr_str = np.array(["Python", "NumPy", "Data"], dtype=np.str_)  # Represents Unicode string text data
+print("Array =", arr_str, "| Data type =", arr_str.dtype)
+
+# # 9. object
+arr_obj = np.array([10, "Python", 3.14, True], dtype=object)  # Represents mixed Python objects of different types
+print("Array =", arr_obj, "| Data type =", arr_obj.dtype)
+
+
+
+
+
+
+
